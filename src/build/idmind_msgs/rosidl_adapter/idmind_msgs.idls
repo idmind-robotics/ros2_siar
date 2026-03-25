@@ -1,0 +1,16 @@
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Bumpers.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Encoders.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Leds.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Log.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Obstacles.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/SafetyStatus.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/SystemStatus.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Velocities.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/VelocitiesError.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:msg/Voltages.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:srv/LightPeriod.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:srv/MotorPosition.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:srv/MotorReset.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:srv/PoleConfig.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:srv/SetCenter.idl
+/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs/rosidl_adapter/idmind_msgs:srv/SteeringGains.idl

@@ -1,0 +1,6 @@
+idmind_teleop:
+  ros__parameters:
+    control_freq: 20
+    kinematics: "6wd"
+    max_vel: 1.0
+    max_rot: 1.0

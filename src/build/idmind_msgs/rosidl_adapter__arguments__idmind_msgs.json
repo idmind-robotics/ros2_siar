@@ -1,0 +1,21 @@
+{
+  "package_name": "idmind_msgs",
+  "non_idl_tuples": [
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Bumpers.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Encoders.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Leds.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Log.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Obstacles.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/SafetyStatus.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/SystemStatus.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Velocities.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/VelocitiesError.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:msg/Voltages.msg",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:srv/LightPeriod.srv",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:srv/MotorPosition.srv",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:srv/MotorReset.srv",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:srv/PoleConfig.srv",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:srv/SetCenter.srv",
+    "/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_msgs:srv/SteeringGains.srv"
+  ]
+}

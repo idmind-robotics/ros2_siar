@@ -1,0 +1,31 @@
+[1.313s] Invoking command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2': PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_serial2 build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/install.log --single-version-externally-managed install_data
+[1.605s] running egg_info
+[1.606s] writing ../build/idmind_serial2/idmind_serial2.egg-info/PKG-INFO
+[1.607s] writing dependency_links to ../build/idmind_serial2/idmind_serial2.egg-info/dependency_links.txt
+[1.607s] writing entry points to ../build/idmind_serial2/idmind_serial2.egg-info/entry_points.txt
+[1.607s] writing requirements to ../build/idmind_serial2/idmind_serial2.egg-info/requires.txt
+[1.608s] writing top-level names to ../build/idmind_serial2/idmind_serial2.egg-info/top_level.txt
+[1.610s] reading manifest file '../build/idmind_serial2/idmind_serial2.egg-info/SOURCES.txt'
+[1.611s] writing manifest file '../build/idmind_serial2/idmind_serial2.egg-info/SOURCES.txt'
+[1.612s] running build
+[1.612s] running build_py
+[1.612s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build
+[1.614s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build/lib
+[1.614s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build/lib/idmind_serial2
+[1.615s] copying ./idmind_serial2/idmind_serialport.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build/lib/idmind_serial2
+[1.616s] copying ./idmind_serial2/__init__.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build/lib/idmind_serial2
+[1.616s] running install
+[1.617s] running install_lib
+[1.620s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages/idmind_serial2
+[1.620s] copying /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build/lib/idmind_serial2/idmind_serialport.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages/idmind_serial2
+[1.621s] copying /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build/lib/idmind_serial2/__init__.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages/idmind_serial2
+[1.622s] byte-compiling /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages/idmind_serial2/idmind_serialport.py to idmind_serialport.cpython-310.pyc
+[1.624s] byte-compiling /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages/idmind_serial2/__init__.py to __init__.cpython-310.pyc
+[1.625s] running install_data
+[1.625s] copying resource/idmind_serial2 -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/ament_index/resource_index/packages
+[1.626s] copying package.xml -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2
+[1.626s] running install_egg_info
+[1.628s] Copying ../build/idmind_serial2/idmind_serial2.egg-info to /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages/idmind_serial2-0.0.0-py3.10.egg-info
+[1.631s] running install_scripts
+[1.657s] writing list of installed files to '/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/install.log'
+[1.689s] Invoked command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2' returned '0': PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_serial2 build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/install.log --single-version-externally-managed install_data

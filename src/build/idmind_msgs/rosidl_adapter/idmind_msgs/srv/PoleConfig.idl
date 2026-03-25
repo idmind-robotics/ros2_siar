@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from idmind_msgs/srv/PoleConfig.srv
+// generated code does not contain a copyright notice
+
+
+module idmind_msgs {
+  module srv {
+    struct PoleConfig_Request {
+      uint8 pole;
+
+      boolean active_high;
+
+      boolean active_low;
+
+      boolean red;
+
+      boolean green;
+
+      boolean blue;
+    };
+    struct PoleConfig_Response {
+      boolean success;
+    };
+  };
+};

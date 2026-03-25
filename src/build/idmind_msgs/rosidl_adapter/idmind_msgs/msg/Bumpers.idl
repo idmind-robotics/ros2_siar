@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from idmind_msgs/msg/Bumpers.msg
+// generated code does not contain a copyright notice
+
+
+module idmind_msgs {
+  module msg {
+    struct Bumpers {
+      boolean no;
+
+      boolean so;
+
+      boolean se;
+
+      boolean ne;
+    };
+  };
+};

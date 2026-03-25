@@ -1,0 +1,689 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_msgs
+[  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  0%] Built target ament_cmake_python_copy_idmind_msgs
+running egg_info
+creating idmind_msgs.egg-info
+writing idmind_msgs.egg-info/PKG-INFO
+writing dependency_links to idmind_msgs.egg-info/dependency_links.txt
+writing top-level names to idmind_msgs.egg-info/top_level.txt
+writing manifest file 'idmind_msgs.egg-info/SOURCES.txt'
+reading manifest file 'idmind_msgs.egg-info/SOURCES.txt'
+writing manifest file 'idmind_msgs.egg-info/SOURCES.txt'
+[  0%] Built target ament_cmake_python_build_idmind_msgs_egg
+[  0%] Built target idmind_msgs__cpp
+[  2%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[  2%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[  2%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[  2%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/leds__functions.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/encoders__functions.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/bumpers__functions.c.o[0m
+[  5%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/system_status__functions.c.o[0m
+[  5%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/safety_status__functions.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/log__functions.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/obstacles__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/velocities__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/velocities_error__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/msg/detail/voltages__functions.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/srv/detail/light_period__functions.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/srv/detail/motor_position__functions.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/srv/detail/motor_reset__functions.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/srv/detail/pole_config__functions.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/srv/detail/set_center__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_c.dir/rosidl_generator_c/idmind_msgs/srv/detail/steering_gains__functions.c.o[0m
+[ 14%] [32m[1mLinking C shared library libidmind_msgs__rosidl_generator_c.so[0m
+[ 14%] Built target idmind_msgs__rosidl_generator_c
+[ 16%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 16%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 17%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/obstacles__type_support.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/encoders__type_support.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/leds__type_support.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/log__type_support.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/bumpers__type_support.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/velocities__type_support.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/velocities_error__type_support.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/safety_status__type_support.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/system_status__type_support.cpp.o[0m
+[ 24%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/msg/voltages__type_support.cpp.o[0m
+[ 24%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/srv/light_period__type_support.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/srv/motor_position__type_support.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/srv/motor_reset__type_support.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/srv/pole_config__type_support.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/srv/set_center__type_support.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/idmind_msgs/srv/steering_gains__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/bumpers__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/leds__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/bumpers__type_support.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/encoders__type_support.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/encoders__type_support.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/log__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/leds__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/log__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/obstacles__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/obstacles__type_support.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/safety_status__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/bumpers__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/system_status__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/encoders__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/velocities__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/leds__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/velocities_error__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/msg/voltages__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/srv/light_period__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/safety_status__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/log__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/obstacles__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/srv/motor_position__type_support.cpp.o[0m
+[ 43%] [32m[1mLinking CXX shared library libidmind_msgs__rosidl_typesupport_cpp.so[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/safety_status__type_support.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/srv/motor_reset__type_support.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/srv/pole_config__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/srv/set_center__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/system_status__type_support.cpp.o[0m
+[ 47%] Built target idmind_msgs__rosidl_typesupport_cpp
+[ 48%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/velocities__type_support.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/idmind_msgs/srv/steering_gains__type_support.cpp.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/system_status__type_support.cpp.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/velocities_error__type_support.cpp.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/velocities__type_support.cpp.o[0m
+[ 50%] [32m[1mLinking CXX shared library libidmind_msgs__rosidl_typesupport_c.so[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/msg/detail/voltages__type_support.cpp.o[0m
+[ 52%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/bumpers__type_support.c.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/srv/detail/light_period__type_support.cpp.o[0m
+[ 53%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/encoders__type_support.c.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/bumpers__type_support_c.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/velocities_error__type_support.cpp.o[0m
+[ 55%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/leds__type_support.c.o[0m
+[ 56%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/log__type_support.c.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/srv/detail/motor_position__type_support.cpp.o[0m
+[ 56%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/obstacles__type_support.c.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/srv/detail/motor_reset__type_support.cpp.o[0m
+[ 57%] Built target idmind_msgs__rosidl_typesupport_c
+[ 58%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/msg/detail/dds_fastrtps/voltages__type_support.cpp.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/safety_status__type_support.c.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/srv/detail/dds_fastrtps/light_period__type_support.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/encoders__type_support_c.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/srv/detail/dds_fastrtps/motor_position__type_support.cpp.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/system_status__type_support.c.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/velocities__type_support.c.o[0m
+[ 63%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/velocities_error__type_support.c.o[0m
+[ 64%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/msg/detail/voltages__type_support.c.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/leds__type_support_c.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/srv/detail/pole_config__type_support.cpp.o[0m
+[ 66%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/srv/detail/light_period__type_support.c.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/srv/detail/set_center__type_support.cpp.o[0m
+[ 67%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/srv/detail/motor_position__type_support.c.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/srv/detail/dds_fastrtps/motor_reset__type_support.cpp.o[0m
+[ 69%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/srv/detail/motor_reset__type_support.c.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/log__type_support_c.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/idmind_msgs/srv/detail/steering_gains__type_support.cpp.o[0m
+[ 70%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/srv/detail/pole_config__type_support.c.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/srv/detail/dds_fastrtps/pole_config__type_support.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/obstacles__type_support_c.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/srv/detail/dds_fastrtps/set_center__type_support.cpp.o[0m
+[ 73%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/srv/detail/set_center__type_support.c.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/safety_status__type_support_c.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/idmind_msgs/srv/detail/dds_fastrtps/steering_gains__type_support.cpp.o[0m
+[ 76%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/idmind_msgs/srv/detail/steering_gains__type_support.c.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/system_status__type_support_c.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/velocities__type_support_c.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/velocities_error__type_support_c.cpp.o[0m
+[ 78%] [32m[1mLinking C shared library libidmind_msgs__rosidl_typesupport_introspection_c.so[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/msg/detail/voltages__type_support_c.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/srv/detail/light_period__type_support_c.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/srv/detail/motor_position__type_support_c.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/srv/detail/motor_reset__type_support_c.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/srv/detail/pole_config__type_support_c.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/srv/detail/set_center__type_support_c.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/idmind_msgs/srv/detail/steering_gains__type_support_c.cpp.o[0m
+[ 83%] [32m[1mLinking CXX shared library libidmind_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[ 83%] Built target idmind_msgs__rosidl_typesupport_introspection_c
+[ 83%] [32m[1mLinking CXX shared library libidmind_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 83%] Built target idmind_msgs__rosidl_typesupport_introspection_cpp
+[ 84%] [32m[1mLinking CXX shared library libidmind_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[ 84%] Built target idmind_msgs__rosidl_typesupport_fastrtps_cpp
+[ 84%] Built target idmind_msgs__rosidl_typesupport_fastrtps_c
+[ 84%] Built target idmind_msgs
+[ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 85%] Built target idmind_msgs__py
+[ 86%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_leds_s.c.o[0m
+[ 86%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_bumpers_s.c.o[0m
+[ 86%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_voltages_s.c.o[0m
+[ 86%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_log_s.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_encoders_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_safety_status_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_obstacles_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_system_status_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_velocities_error_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_velocities_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_light_period_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_motor_reset_s.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_motor_position_s.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_pole_config_s.c.o[0m
+[ 95%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_set_center_s.c.o[0m
+[ 95%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_steering_gains_s.c.o[0m
+[ 96%] [32m[1mLinking C shared library rosidl_generator_py/idmind_msgs/libidmind_msgs__rosidl_generator_py.so[0m
+[ 96%] Built target idmind_msgs__rosidl_generator_py
+[ 99%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/idmind_msgs/_idmind_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 99%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/idmind_msgs/_idmind_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[ 99%] [32mBuilding C object CMakeFiles/idmind_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/idmind_msgs/_idmind_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 99%] [32m[1mLinking C shared library rosidl_generator_py/idmind_msgs/idmind_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] [32m[1mLinking C shared library rosidl_generator_py/idmind_msgs/idmind_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] [32m[1mLinking C shared library rosidl_generator_py/idmind_msgs/idmind_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] Built target idmind_msgs__rosidl_typesupport_c__pyext
+[100%] Built target idmind_msgs__rosidl_typesupport_introspection_c__pyext
+[100%] Built target idmind_msgs__rosidl_typesupport_fastrtps_c__pyext
+-- Install configuration: ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/ament_index/resource_index/rosidl_interfaces/idmind_msgs
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/pole_config.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/motor_reset.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/steering_gains.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/light_period.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/motor_position.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/set_center.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/voltages.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/obstacles.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/leds.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/velocities_error.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__type_support.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__functions.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__struct.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__functions.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/velocities.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/log.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/encoders.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/bumpers.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/safety_status.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/system_status.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/library_path.sh
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/library_path.dsv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_generator_c.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/motor_reset.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/steering_gains.hpp
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/pole_config.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/light_period.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/motor_position.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/set_center.hpp
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__builder.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__type_support.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__struct.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__traits.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/safety_status.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/velocities.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/velocities_error.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/log.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/obstacles.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/system_status.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/encoders.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/leds.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/voltages.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/bumpers.hpp
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/dds_fastrtps
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/dds_fastrtps
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__rosidl_typesupport_introspection_c.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__type_support.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_c.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/pole_config__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/steering_gains__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/set_center__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_reset__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/motor_position__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/srv/detail/light_period__type_support.cpp
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg
+-- Up-to-date: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/safety_status__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities_error__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/encoders__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/velocities__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/bumpers__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/obstacles__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/leds__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/voltages__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/include/idmind_msgs/idmind_msgs/msg/detail/log__type_support.cpp
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/pythonpath.sh
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/pythonpath.dsv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs-0.0.0-py3.10.egg-info
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs-0.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/_idmind_msgs_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_motor_reset_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_motor_reset.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_light_period_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_motor_position_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_set_center_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/__init__.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_steering_gains.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_motor_position.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_pole_config_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_set_center.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_pole_config.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_steering_gains_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_light_period.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/__init__.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_system_status.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_system_status_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_velocities_error.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_velocities_error_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_encoders_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_bumpers_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/__init__.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_obstacles.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_velocities_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_obstacles_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_voltages_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_leds_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_leds.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_voltages.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_log.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_safety_status.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_bumpers.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_encoders.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_safety_status_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_log_s.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_velocities.py
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/_idmind_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/libidmind_msgs__rosidl_generator_py.so
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/_idmind_msgs_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+Listing '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/__init__.py'...
+Listing '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/__init__.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_bumpers.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_encoders.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_leds.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_log.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_obstacles.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_safety_status.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_system_status.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_velocities.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_velocities_error.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/msg/_voltages.py'...
+Listing '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/__init__.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_light_period.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_motor_position.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_motor_reset.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_pole_config.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_set_center.py'...
+Compiling '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/srv/_steering_gains.py'...
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages/idmind_msgs/idmind_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_generator_py.so
+-- Set runtime path of "/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib/libidmind_msgs__rosidl_generator_py.so" to ""
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Bumpers.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Encoders.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Leds.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Log.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Obstacles.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/SafetyStatus.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/SystemStatus.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Velocities.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/VelocitiesError.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Voltages.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/LightPeriod.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorPosition.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorReset.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/PoleConfig.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SetCenter.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SteeringGains.idl
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Bumpers.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Encoders.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Leds.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Log.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Obstacles.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/SafetyStatus.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/SystemStatus.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Velocities.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/VelocitiesError.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/msg/Voltages.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/LightPeriod.srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/LightPeriod_Request.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/LightPeriod_Response.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorPosition.srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorPosition_Request.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorPosition_Response.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorReset.srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorReset_Request.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/MotorReset_Response.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/PoleConfig.srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/PoleConfig_Request.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/PoleConfig_Response.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SetCenter.srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SetCenter_Request.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SetCenter_Response.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SteeringGains.srv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SteeringGains_Request.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/srv/SteeringGains_Response.msg
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/ament_index/resource_index/package_run_dependencies/idmind_msgs
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/ament_index/resource_index/parent_prefix_path/idmind_msgs
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/ament_prefix_path.sh
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/ament_prefix_path.dsv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/path.sh
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/environment/path.dsv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/local_setup.bash
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/local_setup.sh
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/local_setup.zsh
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/local_setup.dsv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/package.dsv
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/ament_index/resource_index/packages/idmind_msgs
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_generator_cExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_generator_cppExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_cExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_generator_pyExport.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/export_idmind_msgs__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgsConfig.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/cmake/idmind_msgsConfig-version.cmake
+-- Installing: /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/share/idmind_msgs/package.xml

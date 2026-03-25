@@ -1,0 +1,41 @@
+[1.574s] Invoking command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_teleop': AMENT_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs LD_LIBRARY_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_teleop build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/install.log --single-version-externally-managed install_data
+[1.863s] running egg_info
+[1.864s] creating ../build/idmind_teleop/idmind_teleop.egg-info
+[1.865s] writing ../build/idmind_teleop/idmind_teleop.egg-info/PKG-INFO
+[1.865s] writing dependency_links to ../build/idmind_teleop/idmind_teleop.egg-info/dependency_links.txt
+[1.865s] writing entry points to ../build/idmind_teleop/idmind_teleop.egg-info/entry_points.txt
+[1.866s] writing requirements to ../build/idmind_teleop/idmind_teleop.egg-info/requires.txt
+[1.866s] writing top-level names to ../build/idmind_teleop/idmind_teleop.egg-info/top_level.txt
+[1.866s] writing manifest file '../build/idmind_teleop/idmind_teleop.egg-info/SOURCES.txt'
+[1.868s] reading manifest file '../build/idmind_teleop/idmind_teleop.egg-info/SOURCES.txt'
+[1.868s] writing manifest file '../build/idmind_teleop/idmind_teleop.egg-info/SOURCES.txt'
+[1.870s] running build
+[1.870s] running build_py
+[1.870s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build
+[1.871s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build/lib
+[1.871s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build/lib/idmind_teleop
+[1.872s] copying idmind_teleop/__init__.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build/lib/idmind_teleop
+[1.872s] copying idmind_teleop/joy_controller.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build/lib/idmind_teleop
+[1.873s] running install
+[1.873s] running install_lib
+[1.875s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages/idmind_teleop
+[1.876s] copying /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build/lib/idmind_teleop/__init__.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages/idmind_teleop
+[1.876s] copying /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build/lib/idmind_teleop/joy_controller.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages/idmind_teleop
+[1.877s] byte-compiling /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages/idmind_teleop/__init__.py to __init__.cpython-310.pyc
+[1.878s] byte-compiling /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages/idmind_teleop/joy_controller.py to joy_controller.cpython-310.pyc
+[1.880s] running install_data
+[1.880s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/ament_index
+[1.881s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/ament_index/resource_index
+[1.882s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/ament_index/resource_index/packages
+[1.883s] copying resource/idmind_teleop -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/ament_index/resource_index/packages
+[1.883s] copying package.xml -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/idmind_teleop
+[1.883s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/idmind_teleop/launch
+[1.884s] copying launch/teleop.launch.py -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/idmind_teleop/launch
+[1.885s] creating /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/idmind_teleop/cfg
+[1.886s] copying cfg/teleop.yaml -> /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/share/idmind_teleop/cfg
+[1.887s] running install_egg_info
+[1.889s] Copying ../build/idmind_teleop/idmind_teleop.egg-info to /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages/idmind_teleop-0.0.0-py3.10.egg-info
+[1.891s] running install_scripts
+[1.911s] Installing joy_controller script to /home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/idmind_teleop
+[1.912s] writing list of installed files to '/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/install.log'
+[1.942s] Invoked command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_teleop' returned '0': AMENT_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs LD_LIBRARY_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_teleop/lib/python3.10/site-packages:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_teleop build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_teleop/install.log --single-version-externally-managed install_data

@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from idmind_msgs/msg/SafetyStatus.msg
+// generated code does not contain a copyright notice
+
+
+module idmind_msgs {
+  module msg {
+    struct SafetyStatus {
+      boolean lidar_alert;
+
+      boolean lidar_warning;
+
+      boolean lidar_attention;
+
+      boolean remote_enable;
+
+      boolean front_bumper;
+
+      boolean back_bumper;
+
+      boolean steering_enable;
+    };
+  };
+};

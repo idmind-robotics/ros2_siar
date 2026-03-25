@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from idmind_msgs/srv/LightPeriod.srv
+// generated code does not contain a copyright notice
+
+
+module idmind_msgs {
+  module srv {
+    struct LightPeriod_Request {
+      uint16 period;
+
+      uint8 duty_cycle;
+    };
+    struct LightPeriod_Response {
+      boolean success;
+    };
+  };
+};

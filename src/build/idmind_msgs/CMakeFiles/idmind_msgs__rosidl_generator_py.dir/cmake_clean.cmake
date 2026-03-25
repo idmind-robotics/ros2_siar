@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_bumpers_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_bumpers_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_encoders_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_encoders_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_leds_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_leds_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_log_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_log_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_obstacles_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_obstacles_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_safety_status_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_safety_status_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_system_status_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_system_status_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_velocities_error_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_velocities_error_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_velocities_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_velocities_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_voltages_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/msg/_voltages_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_light_period_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_light_period_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_motor_position_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_motor_position_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_motor_reset_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_motor_reset_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_pole_config_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_pole_config_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_set_center_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_set_center_s.c.o.d"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_steering_gains_s.c.o"
+  "CMakeFiles/idmind_msgs__rosidl_generator_py.dir/rosidl_generator_py/idmind_msgs/srv/_steering_gains_s.c.o.d"
+  "rosidl_generator_py/idmind_msgs/libidmind_msgs__rosidl_generator_py.pdb"
+  "rosidl_generator_py/idmind_msgs/libidmind_msgs__rosidl_generator_py.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/idmind_msgs__rosidl_generator_py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

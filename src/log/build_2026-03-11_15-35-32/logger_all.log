@@ -1,0 +1,324 @@
+[0.337s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'idmind_motors', 'idmind_sensors', 'idmind_serial2']
+[0.337s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['idmind_motors', 'idmind_sensors', 'idmind_serial2'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72e76965dc30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72e76975ec20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72e76975ec20>>, mixin_verb=('build',))
+[0.852s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.852s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.852s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.852s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.853s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.853s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.853s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/soufyou/ros2_ws/src/catkin_siar/src'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extensions ['ignore', 'ignore_ament_install']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extension 'ignore'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extension 'ignore_ament_install'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extensions ['colcon_pkg']
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extension 'colcon_pkg'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extensions ['colcon_meta']
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extension 'colcon_meta'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extensions ['ros']
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(arduimu_v3) by extension 'ros'
+[0.881s] DEBUG:colcon.colcon_core.package_identification:Package 'arduimu_v3' with type 'ros.catkin' and name 'arduimu_v3'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extensions ['ignore', 'ignore_ament_install']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extension 'ignore'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extension 'ignore_ament_install'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extensions ['colcon_pkg']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extension 'colcon_pkg'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extensions ['colcon_meta']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extension 'colcon_meta'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extensions ['ros']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(astra_multicamera) by extension 'ros'
+[0.884s] DEBUG:colcon.colcon_core.package_identification:Package 'astra_multicamera' with type 'ros.catkin' and name 'astra_multicamera'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extensions ['ignore', 'ignore_ament_install']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extension 'ignore'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extension 'ignore_ament_install'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extensions ['colcon_pkg']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extension 'colcon_pkg'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extensions ['colcon_meta']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extension 'colcon_meta'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extensions ['ros']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_motors) by extension 'ros'
+[0.887s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_motors' with type 'ros.ament_python' and name 'idmind_motors'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extension 'ignore'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extension 'ignore_ament_install'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extensions ['colcon_pkg']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extension 'colcon_pkg'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extensions ['colcon_meta']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extension 'colcon_meta'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extensions ['ros']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_msgs) by extension 'ros'
+[0.889s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_msgs' with type 'ros.ament_cmake' and name 'idmind_msgs'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extension 'ignore'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extension 'ignore_ament_install'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extensions ['colcon_pkg']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extension 'colcon_pkg'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extensions ['colcon_meta']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extension 'colcon_meta'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extensions ['ros']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_navigation) by extension 'ros'
+[0.891s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_navigation' with type 'ros.catkin' and name 'idmind_navigation'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extensions ['ignore', 'ignore_ament_install']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extension 'ignore'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extension 'ignore_ament_install'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extensions ['colcon_pkg']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extension 'colcon_pkg'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extensions ['colcon_meta']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extension 'colcon_meta'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extensions ['ros']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_sensors) by extension 'ros'
+[0.893s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_sensors' with type 'ros.ament_python' and name 'idmind_sensors'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extensions ['ignore', 'ignore_ament_install']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extension 'ignore'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extension 'ignore_ament_install'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extensions ['colcon_pkg']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extension 'colcon_pkg'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extensions ['colcon_meta']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extension 'colcon_meta'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extensions ['ros']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_serial2) by extension 'ros'
+[0.895s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_serial2' with type 'ros.ament_python' and name 'idmind_serial2'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extensions ['ignore', 'ignore_ament_install']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extension 'ignore'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extension 'ignore_ament_install'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extensions ['colcon_pkg']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extension 'colcon_pkg'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extensions ['colcon_meta']
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extension 'colcon_meta'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extensions ['ros']
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_siar) by extension 'ros'
+[0.897s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_siar' with type 'ros.catkin' and name 'idmind_siar'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extensions ['ignore', 'ignore_ament_install']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extension 'ignore'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extension 'ignore_ament_install'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extensions ['colcon_pkg']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extension 'colcon_pkg'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extensions ['colcon_meta']
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extension 'colcon_meta'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extensions ['ros']
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(idmind_teleop) by extension 'ros'
+[0.899s] DEBUG:colcon.colcon_core.package_identification:Package 'idmind_teleop' with type 'ros.catkin' and name 'idmind_teleop'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extension 'ignore'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extension 'ignore_ament_install'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extensions ['colcon_pkg']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extension 'colcon_pkg'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extensions ['colcon_meta']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extension 'colcon_meta'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extensions ['ros']
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_camera) by extension 'ros'
+[0.904s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_astra_camera' with type 'ros.catkin' and name 'astra_camera'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extensions ['ignore', 'ignore_ament_install']
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extension 'ignore'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extension 'ignore_ament_install'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extensions ['colcon_pkg']
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extension 'colcon_pkg'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extensions ['colcon_meta']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extension 'colcon_meta'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extensions ['ros']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(ros_astra_launch) by extension 'ros'
+[0.906s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_astra_launch' with type 'ros.catkin' and name 'astra_launch'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extension 'ignore'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extension 'ignore_ament_install'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extensions ['colcon_pkg']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extension 'colcon_pkg'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extensions ['colcon_meta']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extension 'colcon_meta'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extensions ['ros']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(rplidar_ros) by extension 'ros'
+[0.908s] DEBUG:colcon.colcon_core.package_identification:Package 'rplidar_ros' with type 'ros.catkin' and name 'rplidar_ros'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extensions ['ignore', 'ignore_ament_install']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extension 'ignore'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extension 'ignore_ament_install'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extensions ['colcon_pkg']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extension 'colcon_pkg'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extensions ['colcon_meta']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extension 'colcon_meta'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extensions ['ros']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(siar_description) by extension 'ros'
+[0.909s] DEBUG:colcon.colcon_core.package_identification:Package 'siar_description' with type 'ros.ament_cmake' and name 'siar_description'
+[0.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'arduimu_v3' in 'arduimu_v3'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'astra_camera' in 'ros_astra_camera'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'idmind_msgs' in 'idmind_msgs'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'idmind_navigation' in 'idmind_navigation'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'idmind_siar' in 'idmind_siar'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'idmind_teleop' in 'idmind_teleop'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rplidar_ros' in 'rplidar_ros'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'siar_description' in 'siar_description'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'astra_launch' in 'ros_astra_launch'
+[0.961s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'astra_multicamera' in 'astra_multicamera'
+[0.962s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.962s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.971s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 369 installed packages in /opt/ros/humble
+[0.973s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'cmake_args' from command line to 'None'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'cmake_target' from command line to 'None'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'cmake_clean_cache' from command line to 'False'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'cmake_clean_first' from command line to 'False'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'cmake_force_configure' from command line to 'False'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'ament_cmake_args' from command line to 'None'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'catkin_cmake_args' from command line to 'None'
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_serial2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.110s] DEBUG:colcon.colcon_core.verb:Building package 'idmind_serial2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2', 'merge_install': False, 'path': '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2', 'symlink_install': False, 'test_result_base': None}
+[1.110s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'cmake_args' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'cmake_target' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'cmake_clean_cache' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'cmake_clean_first' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'cmake_force_configure' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'ament_cmake_args' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'catkin_cmake_args' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_motors' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.111s] DEBUG:colcon.colcon_core.verb:Building package 'idmind_motors' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors', 'merge_install': False, 'path': '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_motors', 'symlink_install': False, 'test_result_base': None}
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'cmake_args' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'cmake_target' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'cmake_clean_cache' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'cmake_clean_first' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'cmake_force_configure' from command line to 'False'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'ament_cmake_args' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'catkin_cmake_args' from command line to 'None'
+[1.111s] Level 5:colcon.colcon_core.verb:set package 'idmind_sensors' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.111s] DEBUG:colcon.colcon_core.verb:Building package 'idmind_sensors' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors', 'merge_install': False, 'path': '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_sensors', 'symlink_install': False, 'test_result_base': None}
+[1.112s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.113s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.113s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2' with build type 'ament_python'
+[1.114s] Level 1:colcon.colcon_core.shell:create_environment_hook('idmind_serial2', 'ament_prefix_path')
+[1.122s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.122s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/hook/ament_prefix_path.ps1'
+[1.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/hook/ament_prefix_path.dsv'
+[1.126s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/hook/ament_prefix_path.sh'
+[1.128s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.128s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.134s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_motors' with build type 'ament_python'
+[1.135s] Level 1:colcon.colcon_core.shell:create_environment_hook('idmind_motors', 'ament_prefix_path')
+[1.135s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/hook/ament_prefix_path.ps1'
+[1.136s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/hook/ament_prefix_path.dsv'
+[1.136s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/hook/ament_prefix_path.sh'
+[1.137s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.137s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.475s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2'
+[1.475s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.475s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.778s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_motors'
+[1.778s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.779s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2': PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_serial2 build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/install.log --single-version-externally-managed install_data
+[2.435s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_motors': AMENT_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs LD_LIBRARY_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/lib/python3.10/site-packages:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_motors build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors/install.log --single-version-externally-managed install_data
+[2.804s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_serial2' returned '0': PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_serial2 build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_serial2/install.log --single-version-externally-managed install_data
+[2.812s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2' for CMake module files
+[2.814s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2' for CMake config files
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/bin'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/pkgconfig/idmind_serial2.pc'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages'
+[2.816s] Level 1:colcon.colcon_core.shell:create_environment_hook('idmind_serial2', 'pythonpath')
+[2.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/hook/pythonpath.ps1'
+[2.817s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/hook/pythonpath.dsv'
+[2.818s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/hook/pythonpath.sh'
+[2.819s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/bin'
+[2.819s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(idmind_serial2)
+[2.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/package.ps1'
+[2.820s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/package.dsv'
+[2.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/package.sh'
+[2.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/package.bash'
+[2.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/idmind_serial2/package.zsh'
+[2.825s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/share/colcon-core/packages/idmind_serial2)
+[2.828s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_sensors' with build type 'ament_python'
+[2.828s] Level 1:colcon.colcon_core.shell:create_environment_hook('idmind_sensors', 'ament_prefix_path')
+[2.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/hook/ament_prefix_path.ps1'
+[2.830s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/hook/ament_prefix_path.dsv'
+[2.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/hook/ament_prefix_path.sh'
+[2.832s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.832s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.838s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors' for CMake module files
+[2.839s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_motors' returned '0': AMENT_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs LD_LIBRARY_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/lib/python3.10/site-packages:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_motors build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_motors/install.log --single-version-externally-managed install_data
+[2.841s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors' for CMake config files
+[2.844s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/lib'
+[2.844s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/bin'
+[2.845s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/lib/pkgconfig/idmind_motors.pc'
+[2.845s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/lib/python3.10/site-packages'
+[2.845s] Level 1:colcon.colcon_core.shell:create_environment_hook('idmind_motors', 'pythonpath')
+[2.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/hook/pythonpath.ps1'
+[2.846s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/hook/pythonpath.dsv'
+[2.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/hook/pythonpath.sh'
+[2.848s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/bin'
+[2.848s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(idmind_motors)
+[2.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/package.ps1'
+[2.849s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/package.dsv'
+[2.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/package.sh'
+[2.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/package.bash'
+[2.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/idmind_motors/package.zsh'
+[2.852s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_motors/share/colcon-core/packages/idmind_motors)
+[3.285s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_sensors'
+[3.286s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.286s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.021s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_sensors': AMENT_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2:${AMENT_PREFIX_PATH} PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/lib/python3.10/site-packages:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_sensors build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors/install.log --single-version-externally-managed install_data
+[4.375s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors' for CMake module files
+[4.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/soufyou/ros2_ws/src/catkin_siar/src/idmind_sensors' returned '0': AMENT_PREFIX_PATH=/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2:${AMENT_PREFIX_PATH} PYTHONPATH=/home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/lib/python3.10/site-packages:/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_serial2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/idmind_sensors build --build-base /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors/build install --record /home/soufyou/ros2_ws/src/catkin_siar/src/build/idmind_sensors/install.log --single-version-externally-managed install_data
+[4.376s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors' for CMake config files
+[4.377s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/lib'
+[4.378s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/bin'
+[4.378s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/lib/pkgconfig/idmind_sensors.pc'
+[4.378s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/lib/python3.10/site-packages'
+[4.378s] Level 1:colcon.colcon_core.shell:create_environment_hook('idmind_sensors', 'pythonpath')
+[4.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/hook/pythonpath.ps1'
+[4.379s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/hook/pythonpath.dsv'
+[4.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/hook/pythonpath.sh'
+[4.380s] Level 1:colcon.colcon_core.environment:checking '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/bin'
+[4.380s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(idmind_sensors)
+[4.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/package.ps1'
+[4.381s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/package.dsv'
+[4.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/package.sh'
+[4.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/package.bash'
+[4.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/idmind_sensors/package.zsh'
+[4.383s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/soufyou/ros2_ws/src/catkin_siar/src/install/idmind_sensors/share/colcon-core/packages/idmind_sensors)
+[4.384s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.385s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.386s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.386s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.464s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[4.464s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.465s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.465s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.465s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[4.465s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.466s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/local_setup.ps1'
+[4.468s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/soufyou/ros2_ws/src/catkin_siar/src/install/_local_setup_util_ps1.py'
+[4.469s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/setup.ps1'
+[4.471s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/local_setup.sh'
+[4.472s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/soufyou/ros2_ws/src/catkin_siar/src/install/_local_setup_util_sh.py'
+[4.473s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/setup.sh'
+[4.474s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/local_setup.bash'
+[4.475s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/setup.bash'
+[4.476s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/local_setup.zsh'
+[4.477s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/soufyou/ros2_ws/src/catkin_siar/src/install/setup.zsh'

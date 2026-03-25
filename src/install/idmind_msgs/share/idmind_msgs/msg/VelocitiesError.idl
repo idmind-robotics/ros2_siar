@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from idmind_msgs/msg/VelocitiesError.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Float64.idl"
+
+module idmind_msgs {
+  module msg {
+    typedef std_msgs::msg::Float64 std_msgs__msg__Float64;
+    typedef std_msgs__msg__Float64 std_msgs__msg__Float64__6[6];
+    struct VelocitiesError {
+      std_msgs__msg__Float64__6 velocities_error;
+    };
+  };
+};

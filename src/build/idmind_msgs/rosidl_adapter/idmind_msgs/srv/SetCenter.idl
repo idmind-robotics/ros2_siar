@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from idmind_msgs/srv/SetCenter.srv
+// generated code does not contain a copyright notice
+
+
+module idmind_msgs {
+  module srv {
+    struct SetCenter_Request {
+      float position;
+    };
+    struct SetCenter_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

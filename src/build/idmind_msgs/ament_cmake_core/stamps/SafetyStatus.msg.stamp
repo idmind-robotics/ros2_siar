@@ -1,0 +1,7 @@
+bool lidar_alert
+bool lidar_warning
+bool lidar_attention
+bool remote_enable
+bool front_bumper
+bool back_bumper
+bool steering_enable

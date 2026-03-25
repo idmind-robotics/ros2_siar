@@ -1,0 +1,4 @@
+bool driver_enabled
+bool driver_halted
+bool driver_reset
+int16 driver_faults

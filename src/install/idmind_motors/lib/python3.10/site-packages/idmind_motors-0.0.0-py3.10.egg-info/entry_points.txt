@@ -1,0 +1,3 @@
+[console_scripts]
+motors_node = idmind_motors.motors_node:main
+
