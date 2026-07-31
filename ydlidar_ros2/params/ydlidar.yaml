@@ -1,0 +1,17 @@
+ydlidar_node:
+  ros__parameters:
+    port: /dev/ydlidar
+    baudrate: 512000
+    frame_id: laser_frame
+    singleChannel: false
+    resolution_fixed: true
+    auto_reconnect: true
+    reversion: true
+    isToFLidar: true
+    angle_min: -180.0
+    angle_max: 180.0
+    min_range: 0.05
+    max_range: 15.0
+    ignore_array: ""
+    samp_rate: 20
+    frequency: 10.0
