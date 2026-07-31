@@ -1,4 +1,13 @@
-*.o
-*.pyc
+# ROS 2
+build/
+install/
+log/
+
+# Python
 __pycache__/
-*~
+*.pyc
+*.pyo
+
+# System environnement
+.DS_Store
+.vscode/
