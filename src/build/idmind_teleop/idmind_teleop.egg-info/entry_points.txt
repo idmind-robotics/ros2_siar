@@ -1,3 +1,0 @@
-[console_scripts]
-joy_controller = idmind_teleop.joy_controller:main
-
