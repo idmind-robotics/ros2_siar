@@ -12,6 +12,7 @@ find_package(geometry_msgs REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
+  "msg/BatteryStatus.msg"
   "msg/Bumpers.msg"
   "msg/Encoders.msg"
   "msg/Leds.msg"
@@ -27,6 +28,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/MotorReset.srv"
   "srv/PoleConfig.srv"
   "srv/SetCenter.srv"
+  "srv/SetStatusLeds.srv"
   "srv/SteeringGains.srv"
   DEPENDENCIES std_msgs geometry_msgs
 )

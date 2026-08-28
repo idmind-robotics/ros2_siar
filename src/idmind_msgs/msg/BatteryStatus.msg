@@ -1,0 +1,10 @@
+bool electronic_battery_charging
+float32 electronic_percentage
+float32 electronic_charge
+float32 electronic_discharge_time
+float32 electronic_charge_time
+bool motor_battery_charging
+float32 motor_percentage
+float32 motor_charge
+float32 motor_discharge_time
+float32 motor_charge_time

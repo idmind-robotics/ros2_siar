@@ -1,0 +1,15 @@
+[Unit]
+Description=Start SIAR Robot Nodes
+After=graphical-session.target
+Wants=graphical-session.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=5
+ExecStart=/home/siar/ros2_siar/starters/start_robot.sh
+TimeoutStopSec=30
+
+[Install]
+WantedBy=graphical-session.target

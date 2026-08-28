@@ -1,0 +1,6 @@
+bool green
+bool yellow
+bool red
+---
+bool success
+string message

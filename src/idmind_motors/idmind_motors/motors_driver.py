@@ -313,12 +313,12 @@ class Motors:
                 checksum = self.s.to_num(ticks_buffer[-2:])
                 bytesum = sum(ticks_buffer[0:-2])
                 if ticks_buffer[0] == msg[0] and bytesum == checksum:
-                    self.front_left_ticks += self.s.to_num(ticks_buffer[1:3])
-                    self.front_right_ticks += self.s.to_num(ticks_buffer[3:5])
-                    self.mid_left_ticks += self.s.to_num(ticks_buffer[5:7])
-                    self.mid_right_ticks += self.s.to_num(ticks_buffer[7:9])
-                    self.back_left_ticks += self.s.to_num(ticks_buffer[9:11])
-                    self.back_right_ticks += self.s.to_num(ticks_buffer[11:13])
+                    self.front_left_ticks = self.s.to_num(ticks_buffer[1:3])
+                    self.front_right_ticks = self.s.to_num(ticks_buffer[3:5])
+                    self.mid_left_ticks = self.s.to_num(ticks_buffer[5:7])
+                    self.mid_right_ticks = self.s.to_num(ticks_buffer[7:9])
+                    self.back_left_ticks = self.s.to_num(ticks_buffer[9:11])
+                    self.back_right_ticks = self.s.to_num(ticks_buffer[11:13])
                     return [self.front_left_ticks, self.front_right_ticks, self.mid_left_ticks,
                             self.mid_right_ticks, self.back_left_ticks, self.back_right_ticks]
                 else:
@@ -433,7 +433,7 @@ class Motors:
 
         :return:
         """
-        msg = [0x59]
+        msg = [0x58]
         if self.s.send_command(bytearray(msg)) != 1:
             print("Error reading get_hardstop_timer")
             return False
@@ -517,3 +517,13 @@ class Motors:
 
 if __name__ == "__main__":
     s = Motors()
+    s.get_firmware()
+    init_ticks = s.get_velocity_motor_ticks()
+    last_ticks = init_ticks[0]
+    for i in range(0, 100):
+        s.set_motor_velocities_control(1200, 0, 0, 0, 0, 0)        
+        ticks = s.get_velocity_motor_ticks()
+        tick_diff = (ticks[0] - last_ticks)/0.05        
+        print(tick_diff)
+        last_ticks = ticks[0]
+        time.sleep(0.05)
